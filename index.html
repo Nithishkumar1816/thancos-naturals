@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        section .first{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Banner.jpg);
+            min-height: 800px;
+            background-repeat: no-repeat;
+            background-size:cover;
+            position: relative;
+        }
+        .info nav{
+            position:fixed;
+            background-color: rgba(116, 115, 115, 0.388);
+            height: 60px;
+            width: 100vw;
+            color: white;
+            z-index: 2;
+            display: flex;
+            justify-content:center;
+            padding-left: 60px;
+            align-items: center;
+
+        }
+        .info nav :first-child{
+            color: brown;
+        }
+        .info a{
+            text-decoration: none;
+            color: white;
+            padding-left: 50px;
+            font-weight: bold;
+        }
+        .info select{
+            color: white;
+            background-color:rgba(116, 115, 115, 0.105);
+            border: none;
+            padding-left: 50px;
+            font-weight: bold;
+        }
+        section.second{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Thancos-Web-bg.jpg);
+            background-repeat: no-repeat;
+            background-size:cover;
+            min-height: 650px;
+            font-size: larger;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            padding: 0px 100px;
+        }
+        .card1{
+            padding-bottom: 90px;
+            display:flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            height: 400px;
+            width: 250px;
+            word-spacing: 20px;
+        }
+         .card2{
+            padding-top: 90px;
+            display: flex;
+            justify-content:center;
+            flex-direction: column;
+            align-items:center;
+            height: 500px;
+            width: 250px;
+            word-spacing: 20px;
+        }
+        section.third{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Thancos-Web-Flav-bg.jpg);
+            background-repeat: no-repeat;
+            background-size:cover;
+            min-height: 800px;
+            font-size: larger;
+            word-spacing: 10px;
+            display: flex;
+            padding: 0px 100px;
+            gap: 100px;
+            align-items: center;
+            top: 100px;
+            position: relative;
+            
+        }
+       .t1{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Flavours.png);
+            background-repeat: no-repeat;
+            background-size:cover;
+            display: flex;
+            flex-direction: column;
+            height: 80vh;
+            width: 400px;
+            justify-content: center;
+            align-items: center;
+        }
+        .t2{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Stores.png);
+              background-repeat: no-repeat;
+            background-size:cover;
+            display: flex;
+            flex-direction: column;
+             height: 80vh;
+            width: 400px;
+            justify-content: center;
+            align-items: center;
+        }
+        .t3{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Franchise.png);
+              background-repeat: no-repeat;
+            background-size:cover;
+            display: flex;
+            flex-direction: column;
+              height: 80vh;
+            width: 400px;
+            justify-content: center;
+            align-items: center;
+        }
+        .third span{
+            margin: 30px;
+            font-weight: bold;
+            font-family: cursive;
+        }
+        .four{
+            background-image: url(https://www.thancosnatural.com/wp-content/uploads/2017/12/Thancos-Web-1.jpg);
+            background-repeat: no-repeat;
+            background-size:cover;
+            height: 70vh;
+            display: flex;
+             position: relative;
+        }
+        .four{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+            background-color: inherit;
+            border: 1px solid white;
+            padding: 0px 300px;
+        }
+        .four h1{
+            padding-bottom: 20px;
+        }
+        .four input{
+            height: 30px;
+            width:50vw;
+            margin-bottom: 20px; 
+            padding-left: 20px;
+            background-color: inherit;
+            border: 1px solid white;
+        }
+        .four textarea{
+            width:50vw;
+            margin-bottom: 20px; 
+            background-color: inherit;
+            border: 1px solid white;
+            color: white;
+            padding-left: 20px;
+            padding-top: 10px;
+        }
+        .four input::placeholder,textarea::placeholder{  
+            color: white;
+        }
+        .four button{
+            display: flex;
+            height: 40px;
+            width: 80px;
+            font-size: large;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            left: 600px;
+            background-color: inherit;
+            border: 3px solid rgba(255, 255, 0, 0.68);
+            color: yellow;
+            border-radius: 5px;
+        }
+        footer>section{
+            background-color: #222;
+            height: 60vh;
+            font-family: cursive;
+            font-size: larger;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            gap: 50px;
+        }
+        .f1{
+            height: 100px;
+            width: 300px;
+        }
+        .f1 h2{
+            color: green;
+        }
+        .f4{
+            background-color: black;
+            display: flex;
+            padding: 0px 100px;
+            color: gray;
+        }
+        .f4 img{
+            height: 50px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <section class="thancos">
+        <div class="info">
+            <nav>
+                <a href="">Home</a>
+                <a href="">About Us</a>
+                <a href="">Franchise</a>
+                <select name="" id="">
+                    <option style="background-color: black;" value="">Flavours</option>
+                    <option style="background-color: black;" value="">Vennila</option>
+                    <option style="background-color: black;" value="">Strawberry</option>
+                    <option style="background-color: black;" value="">Faloda</option>
+                </select>
+                <a href="">Gallery</a>
+                <a href="">Store</a>
+                <a href="">Find Us</a>
+                <a href="">Online Order</a>
+            </nav>
+        </div>
+        <section class="first"></section>
+        <section class="second">
+            <div class="card1">
+                <img src="https://www.thancosnatural.com/wp-content/uploads/2017/12/quality-png.png" alt="">
+                <span>Quality</span><br>
+                <p>Our products are so fresh that it is just manufactured to serve you. As we always know that the people who are health conscious and are also more conscious about the store, so as our outlets are well designed with state of the art looks and maintained hygienically to make you feel more comfort and royal.</p>
+            </div>
+            <div class="card2">
+                <img src="https://www.thancosnatural.com/wp-content/uploads/2017/12/awards-png.png" alt="">
+                <span> Awards</span><br>
+                <p>Thanco’s Naturals Ics Cream is the winner of Franchise Awards 2017. Judged by an independent panel of experts and supported by the Indian Franchise Association (IFA) & with Francorp India as Process advisors, Franchise Awards 2017 reward organizations that have shown outstanding business acumen, passion and achievement of franchise businesses across India. </p>
+                <img src="https://www.thancosnatural.com/wp-content/uploads/2017/12/Award.png" alt="">
+            </div>
+        </section>
+        <section class="third">
+            <div class="t1">
+                <span> Flavours</span>
+                <p>The Ice Cream you eat is so fresh that it is just manufactured to serve you fresh. As we know the people who are health conscious are also more conscious about the store, so as our outlets are well designed with state of art looks and maintained hygienically to feel you more comfort and royal.</p>
+            </div>
+            <div class="t2">
+                <span>Stores</span>
+                <p>We are sure we will reach to 1000 stores within a short span. More over today we have become a big threat to many big proprietor Brands And the varieties of our product range have become big challenge to others.</p>
+            </div>
+            <div class="t3">
+                <span>Franchisee</span>
+                <p>We strongly believe that retailing will be the next big thing in the ice-cream industry. Ice-cream parlors fit in well with the prevailing and upcoming consumer trends. Indulging will increasingly occupy a significant share of the average Indians wallet. And, ice creams are certainly a very good way to indulge!</p>
+            </div>
+        </section>
+            <div class="four">
+                <h1>Suggest A Flavour Now</h1>
+            <input  placeholder="Name" type="text">
+            <input  placeholder="Email Address" type="text">
+            <textarea name="" id="" rows="10" placeholder="Message"></textarea>
+            <button>Submit</button>
+            </div>
+    </section>
+    <footer>
+       <section>
+        <div class="f1">
+         <h2>Contact Us</h2>
+        <p>Thanco Natural Foods Pvt. Ltd
+#1052/20,Mehta Industrial Estate, Gokul 1st Stage 2nd Phase, Triveni Road, Bangalore- 560054, Karnataka, India.</p>
+       </div>
+       <div class="f2">
+        <h2>Email: raghu.thane@gmail.com</h2><br>
+        <span>Ph / Fax: +91 80  23577175</span>
+        <p>Direct : +91 9916502035</p>
+       </div>
+       <div class="f3">
+        <img src="https://www.thancosnatural.com/wp-content/uploads/2017/12/Thancos-Web-footer-png.png" alt="">
+       </div>
+       </section>
+       <div class="f4">
+        <h1>Powered</h1>
+        <img src="https://i.pinimg.com/564x/12/a2/75/12a2752a7f02c7020d8a7b2cfc93d445.jpg" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-kovamsECfN4uXtuCNt5--EvFS7H00AT1DA&s" alt="">
+        <img src="data:image/jpeg;base64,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" alt="">
+       </div>
+    </footer>
+</body>
+</html>
